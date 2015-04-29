@@ -4,37 +4,24 @@ Each provider requires that you set up an app with them (free and easy, see link
 
 ## Using the 'Deploy to Heroku' Button
 
+If you used the "deploy to Heroku" button from the README, you'll be given a form where you can add these credentials to your environment configuration. Presently the Twitter credentials are marked as required, though you can remove that configuration from your Heroku instance at any time after deploying. There is an (open issue)[https://github.com/upvote/upvote/issues/28] to change this behavior.
+
+## Provisioning an App
 
 ### Twitter
 
+Visit (https://apps.twitter.com/)[https://apps.twitter.com/] to create an app. Ensure that the **Sign in with Twitter** setting is enabled.
+
+You'll need your **OAuth API Key** and **OAuth API Secret**. 
+
+### GitHub
+
+Visit (https://github.com/settings/applications)[https://github.com/settings/applications] to create an app.
+
+You'll need your **Application Client ID** and **Application Secret Key**.
+
 ### Facebook
 
+Visit (https://developers.facebook.com/apps/)[https://developers.facebook.com/apps/] to create an app.
 
-
-  "env": {
-    "APP_SECRET_TOKEN": {
-      "generator": "secret"
-    },
-    "TWITTER_API_KEY": {
-      "description": "Twitter OAuth API Key. See https://apps.twitter.com/ to create one."
-    },
-    "TWITTER_API_SECRET": {
-      "description": "Twitter OAuth API Secret."
-    },
-    "GITHUB_CLIENT_ID": {
-      "description:": "GitHub Application Client ID. See https://github.com/settings/applications to create one.",
-      "required": false
-    },
-    "GITHUB_CLIENT_SECRET": {
-      "description:": "GitHub Application Secret Key",
-      "required": false
-    },
-    "FACEBOOK_APP_ID": {
-      "description:": "Facebook App ID. See https://developers.facebook.com/apps/ to create one.",
-      "required": false
-    },
-    "FACEBOOK_APP_SECRET": {
-      "description:": "Facebook App Secret Key",
-      "required": false
-    }
-  },
+You'll need your **Facebook App ID** and **Facebook App Secret Key**. 
