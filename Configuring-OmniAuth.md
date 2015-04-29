@@ -1,4 +1,6 @@
-Presently Upvote **requires** that you configure _at least one_ OmniAuth provider so that users can register. There is an [open issue](https://github.com/upvote/upvote/issues/10) to support a traditional, "organic" registration method. Presently, Twitter, Facebook and GitHub are supported out-of-the-box, though forking the codebase and adding your own should be trivial. For more on that route, see the [OmniAuth](https://github.com/intridea/omniauth) documentation.
+Presently Upvote **requires** that you configure **at least one** OmniAuth provider so that users can register (note that there is an [open issue](https://github.com/upvote/upvote/issues/10) to support a traditional, "organic" registration method).
+
+Presently, Twitter, Facebook and GitHub are supported out-of-the-box, though forking the codebase and adding your own should be trivial. For more on that route, see the [OmniAuth](https://github.com/intridea/omniauth) documentation.
 
 Each provider requires that you set up an app with them (free and easy, see links below). Each provider will issue you an **API key** and **secret token** (these may have different names depending on the provider you select).
 
@@ -15,7 +17,7 @@ For handy reference, here are the default configuration variables Upvote looks f
 * `FACEBOOK_APP_ID`
 * `FACEBOOK_APP_SECRET`
 
-They are all optional, but unless *at least one* pair is provided, users will not be able to sign-in.
+They are all optional, but unless **at least one** pair is provided, users will not be able to sign-in.
 
 ### Heroku
 
