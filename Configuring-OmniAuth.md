@@ -6,7 +6,7 @@ Each provider requires that you set up an app with them (free and easy, see link
 
 Upvote uses Rails' [secrets.yml](https://github.com/upvote/upvote/blob/master/config/secrets.yml) to configure these credentials. By default they are pulled from your environment config. If cloning the Upvote codebase locally, you'll want to modify your copy of `secrets.yml` to include your credentials (or export them via the command line).
 
-If deploying with Heroku, you can specify these credentials by [configuring your environment](https://devcenter.heroku.com/articles/config-vars). For handy reference, here are the default configuration variables Upvote looks for:
+For handy reference, here are the default configuration variables Upvote looks for:
 
 * `TWITTER_API_KEY`
 * `TWITTER_API_SECRET`
@@ -16,6 +16,10 @@ If deploying with Heroku, you can specify these credentials by [configuring your
 * `FACEBOOK_APP_SECRET`
 
 They are all optional, but unless at least one pair is provided, users will not be able to authenticate with Upvote.
+
+### Heroku
+
+If deploying with Heroku, you can specify these credentials by [configuring your environment](https://devcenter.heroku.com/articles/config-vars). 
 
 ## Using the 'Deploy to Heroku' Button
 
