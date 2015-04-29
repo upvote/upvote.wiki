@@ -2,6 +2,21 @@ Presently Upvote **requires** that you configure _at least one_ OmniAuth provide
 
 Each provider requires that you set up an app with them (free and easy, see links below). Each provider will issue you an **API key** and **secret token** (these may have different names depending on the provider you select).
 
+## Environment Variables
+
+Upvote uses Rails' [secrets.yml](https://github.com/upvote/upvote/blob/master/config/secrets.yml) to configure these credentials. By default they are pulled from your environment config. If cloning the Upvote codebase locally, you'll want to modify your copy of `secrets.yml` to include your credentials (or export them via the command line).
+
+If deploying with Heroku, you can specify these credentials by [configuring your environment](https://devcenter.heroku.com/articles/config-vars). For handy reference, here are the default configuration variables Upvote looks for:
+
+* `TWITTER_API_KEY`
+* `TWITTER_API_SECRET`
+* `GITHUB_CLIENT_ID`
+* `GITHUB_CLIENT_SECRET`
+* `FACEBOOK_APP_ID`
+* `FACEBOOK_APP_SECRET`
+
+They are all optional, but unless at least one pair is provided, users will not be able to authenticate with Upvote.
+
 ## Using the 'Deploy to Heroku' Button
 
 If you used the "deploy to Heroku" button from the README, you'll be given a form where you can add these credentials to your environment configuration. Presently the Twitter credentials are marked as required, though you can remove that configuration from your Heroku instance at any time after deploying. There is an [open issue](https://github.com/upvote/upvote/issues/28) to change this behavior.
