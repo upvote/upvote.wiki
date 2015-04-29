@@ -15,7 +15,7 @@ For handy reference, here are the default configuration variables Upvote looks f
 * `FACEBOOK_APP_ID`
 * `FACEBOOK_APP_SECRET`
 
-They are all optional, but unless at least one pair is provided, users will not be able to authenticate with Upvote.
+They are all optional, but unless *at least one* pair is provided, users will not be able to sign-in.
 
 ### Heroku
 
